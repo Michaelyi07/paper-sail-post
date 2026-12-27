@@ -1,0 +1,8 @@
+Node v22.23.1 Chromium 161.0.8219.4
+260 912 2 1 0
+340 664 3 1 0
+426 912 3 1 1
+435 80 0 0 0
+PASS pointer movement jump reset
+PASS route switch, pause, hint switch
+PASS browser checks; errors 0
